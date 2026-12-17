@@ -1,4 +1,4 @@
-/* Reset & Variables */
+
 * {
   margin: 0;
   padding: 0;
@@ -27,7 +27,7 @@ body {
   line-height: 1.6;
 }
 
-/* Navbar */
+
 .navbar {
   background-color: var(--surface);
   padding: 16px 6%;
@@ -77,7 +77,7 @@ nav a:hover {
   cursor: pointer;
 }
 
-/* Hero Section */
+
 .hero {
   min-height: 76vh;
   display: flex;
@@ -123,7 +123,7 @@ nav a:hover {
   flex-wrap: wrap;
 }
 
-/* Buttons */
+
 .btn {
   display: inline-block;
   padding: 13px 26px;
@@ -169,7 +169,7 @@ nav a:hover {
   background-color: #1eb958;
 }
 
-/* Sections */
+
 .section {
   padding: 72px 20px;
 }
@@ -195,7 +195,7 @@ nav a:hover {
   color: var(--muted);
 }
 
-/* Cards Grid */
+
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
@@ -266,7 +266,7 @@ nav a:hover {
   transform: translateX(4px);
 }
 
-/* About Section */
+
 .about {
   background-color: #f6eaee;
   text-align: center;
@@ -279,7 +279,7 @@ nav a:hover {
   color: #4a3740;
 }
 
-/* Contact / Booking Card */
+
 .contact-card {
   background-color: var(--surface);
   border-radius: 14px;
@@ -324,7 +324,7 @@ textarea:focus {
   border-color: var(--primary);
 }
 
-/* Floating WhatsApp Button with Subtle Pulse Animation */
+
 .whatsapp-float {
   position: fixed;
   bottom: 22px;
@@ -353,7 +353,7 @@ textarea:focus {
   }
 }
 
-/* Animations */
+
 .fade-in {
   animation: fadeUp 0.9s ease forwards;
 }
@@ -380,7 +380,7 @@ textarea:focus {
   transform: translateY(0);
 }
 
-/* Footer */
+
 footer {
   background-color: var(--text);
   color: #f4e8ec;
@@ -389,7 +389,6 @@ footer {
   font-size: 0.9rem;
 }
 
-/* Mobile Responsive Navigation */
 @media (max-width: 720px) {
   .menu-toggle {
     display: block;

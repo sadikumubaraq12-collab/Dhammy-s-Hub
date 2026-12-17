@@ -1,7 +1,7 @@
-// Replace with Dhammy's Hub real WhatsApp number (include 234, drop the leading 0)
+
 const WHATSAPP_NUMBER = "2349015104319";
 
-// Mobile menu toggle
+
 const menuToggle = document.getElementById("menuToggle");
 const navMenu = document.getElementById("navMenu");
 
@@ -15,7 +15,7 @@ document.querySelectorAll("#navMenu a").forEach((link) => {
   });
 });
 
-// Scroll reveal animation
+
 const reveals = document.querySelectorAll(".reveal");
 
 const observer = new IntersectionObserver(
@@ -32,7 +32,7 @@ const observer = new IntersectionObserver(
 
 reveals.forEach((el) => observer.observe(el));
 
-// Quick-select service buttons on cards
+
 document.querySelectorAll(".btn-link").forEach((btn) => {
   btn.addEventListener("click", () => {
     const item = btn.getAttribute("data-item");
@@ -41,7 +41,7 @@ document.querySelectorAll(".btn-link").forEach((btn) => {
   });
 });
 
-// Send booking / order form directly to WhatsApp
+
 document.getElementById("whatsappForm").addEventListener("submit", (e) => {
   e.preventDefault();
 
