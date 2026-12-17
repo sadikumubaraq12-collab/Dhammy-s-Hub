@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dhammy's Hub — Hair Plaiting, Hair Sales &amp; Skincare</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="navbar">
+    <div class="logo">Dhammy's <span>Hub</span></div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">&#9776;</button>
+    <nav id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#services">Services &amp; Shop</a>
+      <a href="#about">About</a>
+      <a href="#book">Book / Order</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content fade-in">
+      <span class="badge">Beauty &amp; Self-Care Studio</span>
+      <h1>Look Stunning, Feel Confident Everyday</h1>
+      <p>
+        Your go-to hub for neat hair plaiting, quality hair extensions,
+        nourishing body creams, and glowing organic soaps.
+      </p>
+      <div class="hero-buttons">
+        <a href="#book" class="btn btn-primary">Book via WhatsApp</a>
+        <a href="#services" class="btn btn-outline">Explore Services</a>
+      </div>
+    </div>
+  </section>
+
+ <!-- Services & Products -->
+  <!-- Services & Products -->
+  <section id="services" class="section container">
+    <div class="section-header reveal">
+      <h2>Our Services &amp; Products</h2>
+      <p>Tap any item below to send a quick inquiry or order directly on WhatsApp.</p>
+    </div>
+
+    <div class="grid">
+      <div class="card reveal">
+        <!-- Inserted the new braids image -->
+        <img src="images/Gemini_Generated_Image_cd38c232fd331927.jpeg" alt="Intricate Ghana Weaving Braids by Dhammy's Hub" class="card-img" />
+        <div class="card-body">
+          <h3>Hair Plaiting</h3>
+          <p>Knotless braids, cornrows, Ghana weaving, twists, and protective styles done neatly to last.</p>
+          <button class="btn-link" data-item="Hair Plaiting">Chat on WhatsApp &rarr;</button>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <!-- Inserted the new hair sales image -->
+        <img src="images/hair order.jpeg" alt="Premium Human Hair Extensions at Dhammy's Hub" class="card-img" />
+        <div class="card-body">
+          <h3>Hair Sales</h3>
+          <p>Soft, tangle-free human hair bundles, wigs, and attachments in all lengths and shades.</p>
+          <button class="btn-link" data-item="Hair Sales">Chat on WhatsApp &rarr;</button>
+        </div>
+      </div>
+
+      <div class="card reveal">
+     
+        <img src="images/Dhammy’s Hub Body Cream Glow.png" alt="Dhammy's Hub Radiant Glow Skincare Range" class="card-img" />
+        <div class="card-body">
+          <h3>Body Creams</h3>
+          <p>Nourishing lotions and "Radiant Glow" creams formulated to keep your skin soft and luminous.</p>
+          <button class="btn-link" data-item="Body Cream">Chat on WhatsApp &rarr;</button>
+        </div>
+      </div>
+
+      <div class="card reveal">
+     
+        <img src="images/skin care.png" alt="Artisanal Organic Soaps at Dhammy's Hub" class="card-img" />
+        <div class="card-body">
+          <h3>Soaps &amp; Skincare</h3>
+          <p>Gentle black soaps, brightening bars, and herbal bath essentials for smooth, healthy skin.</p>
+          <button class="btn-link" data-item="Soaps & Skincare">Chat on WhatsApp &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking & Quick Order Form -->
+  <section id="book" class="section container">
+    <div class="section-header reveal">
+      <h2>Book an Appointment or Order</h2>
+      <p>Fill out your details and your message will open directly in WhatsApp.</p>
+    </div>
+
+    <div class="contact-card reveal">
+      <div class="contact-info">
+        <h3>Get in Touch</h3>
+        <p><strong>WhatsApp / Call:</strong> +234 901 510 4319</p>
+        <p><strong>Opening Hours:</strong> Mon – Sat: 8:30 AM – 7:00 PM</p>
+        <p><strong>Service:</strong> Walk-in appointments &amp; product orders via WhatsApp</p>
+      </div>
+
+      <form id="whatsappForm">
+        <input type="text" id="custName" placeholder="Your Name" required />
+        <select id="custService" required>
+          <option value="">Select Service or Product...</option>
+          <option value="Hair Plaiting">Hair Plaiting</option>
+          <option value="Hair Sales">Hair Sales</option>
+          <option value="Body Cream">Body Cream</option>
+          <option value="Soaps & Skincare">Soaps &amp; Skincare</option>
+        </select>
+        <textarea id="custDetails" rows="4" placeholder="Preferred style, hair length, cream/soap type, or date..."></textarea>
+        <button type="submit" class="btn btn-whatsapp">Send on WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/2349015104319?text=Hello%20Dhammy's%20Hub!%20I%20would%20like%20to%20make%20an%20inquiry."
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    Chat on WhatsApp
+  </a>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Dhammy's Hub. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
